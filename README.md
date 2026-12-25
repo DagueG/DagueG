@@ -16,15 +16,35 @@
 
 ## About me
 
-AI engineer with nearly 3 years of experience integrating **LLMs and AI agents into real business processes**, each with its own rules, and shipping them to production in demanding environments such as banking and insurance.
+AI engineer with 3 years of experience **automating business processes for banking and insurance**, with LLMs where they help, each process with its own rules and running in production. On my own projects, I build AI agents and the tools to test them.
 
-Client automation projects are confidential and not published here. This profile shows personal and training projects.
+Client automation projects are confidential and not published here. This profile shows my open source tools and my personal and training projects.
 
 **Product:** I designed and launched [AOfinder](https://aofinder.fr) on my own, an AI-powered SaaS for public procurement monitoring (vector search, LLM re-ranking, automated alerts).
+
+**Available for freelance work from 1 February 2027**, full time, remote or on site: fixed-price deliverables or day rate. [Portfolio and live demos](https://www.thecoloss.com/dagueg).
 
 ---
 
 ## Featured projects
+
+### 🧾 cobolden · What did this COBOL change really change?
+Finds an input on which two versions of a COBOL program differ, then confirms it by running both. It also checks a rewrite in another language against the original. Run on AWS CardDemo, it revealed four new bugs in the opensource COBOL 4J translator, [reported to its authors](https://github.com/DagueG/cobolden#cobol-to-java-with-opensource-cobol-4j).
+
+`Symbolic execution` `Z3` `Python` `GnuCOBOL` `MCP` `Claude Code`
+
+[See it on real programs →](https://dagueg.github.io/cobolden/) · [View repo →](https://github.com/DagueG/cobolden)
+
+---
+
+### 🤖 Tooling for Claude agents
+- [agent-harness](https://github.com/DagueG/agent-harness): a readable agent loop with validated tools, human approval for side effects, budgets and full traces, testable without an API key.
+- [llm-evals](https://github.com/DagueG/llm-evals): prompt tests in YAML, scored by rules or an LLM judge, with a confidence interval between two versions and a CI gate.
+- [doc-search-mcp](https://github.com/DagueG/doc-search-mcp): an MCP server that lets Claude search internal documents and cite them by line.
+
+`Claude` `MCP` `Evals` `Guardrails` `Python`
+
+---
 
 ### ♟️ AI chess coach agent
 LangGraph agent that suggests opening moves, falls back on Stockfish evaluation, and enriches answers with RAG on Wikichess articles and explanatory videos.
@@ -78,6 +98,11 @@ DQN agent landing a lunar module: 96/100 successful landings, average reward ~27
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+
+
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 
 
